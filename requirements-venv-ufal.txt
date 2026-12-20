@@ -5,7 +5,7 @@ aioboto3==15.5.0
 aiobotocore==2.25.1
 aiofiles==25.1.0
 aiohappyeyeballs==2.6.1
-aiohttp==3.13.5
+aiohttp==3.14.4
 aioitertools==0.13.0
 aiosignal==1.4.0
 annotated-doc==0.0.4
@@ -26,7 +26,7 @@ botocore==1.40.61
 cachetools==6.2.1
 catalogue==2.0.10
 cbor2==5.7.0
-certifi==2025.10.5
+certifi==2026.10.18
 cffi==2.0.0
 chardet==5.2.0
 charset-normalizer==3.4.4
@@ -55,7 +55,7 @@ depyf==0.20.0
 dill==0.3.8
 diskcache==5.6.3
 distro==1.9.0
-dnspython==2.8.0
+dnspython==2.9.2
 docstring_parser==0.17.0
 dotenv==0.9.9
 einops==0.8.1
@@ -69,7 +69,7 @@ fastapi==0.121.3
 fastapi-cli==0.0.14
 fastapi-cloud-cli==0.3.1
 fastrlock==0.8.3
-filelock==3.20.0
+filelock==4.3.0
 fire==0.7.1
 flash_attn @ https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3+cu126torch2.10-cp311-cp311-linux_x86_64.whl#sha256=6d543d2791727f47d52c148a23fa77631faaf918a1273e8b2863f51ed79e11b8
 flashinfer-cubin==0.6.6
@@ -80,7 +80,7 @@ frozenlist==1.8.0
 fsspec==2025.3.0
 gguf==0.17.1
 gitdb==4.0.12
-GitPython==3.1.45
+GitPython==3.2.1
 googleapis-common-protos==1.74.0
 grpcio==1.80.0
 h11==0.16.0
@@ -135,7 +135,7 @@ MarkupSafe==3.0.3
 matplotlib==3.10.7
 matplotlib-inline==0.2.1
 mbstrdecoder==1.1.4
-mcp==1.27.0
+mcp==1.30.0
 mdit-py-plugins==0.5.0
 mdurl==0.1.2
 mistral_common==1.11.0
@@ -143,7 +143,7 @@ mmh3==5.2.0
 model-hosting-container-standards==0.1.14
 more-itertools==10.8.0
 mpmath==1.3.0
-msgpack==1.1.2
+msgpack==1.2.3
 msgspec==0.19.0
 multidict==6.7.0
 multiprocess==0.70.16
@@ -153,7 +153,7 @@ nest-asyncio==1.6.0
 nest-asyncio2==1.7.1
 networkx==3.5
 ninja==1.13.0
-nltk==3.9.1
+nltk==3.10.4
 numba==0.61.2
 numexpr==2.14.1
 numpy==2.2.6
@@ -181,7 +181,7 @@ openai==2.6.0
 openai-harmony==0.0.4
 opencv-python-headless==4.13.0.92
 openpyxl==3.1.5
-opentelemetry-api==1.41.0
+opentelemetry-api==1.45.2
 opentelemetry-exporter-otlp==1.41.0
 opentelemetry-exporter-otlp-proto-common==1.41.0
 opentelemetry-exporter-otlp-proto-grpc==1.41.0
@@ -200,7 +200,7 @@ pathvalidate==3.3.1
 pdf2image==1.17.0
 peft==0.19.1
 pexpect==4.9.0
-pillow==12.0.0
+pillow==13.0.0
 platformdirs==4.5.0
 ply==3.11
 portalocker==3.2.0
@@ -224,7 +224,7 @@ pydantic-extra-types==2.10.6
 pydantic-settings==2.13.1
 pydantic_core==2.41.4
 Pygments==2.19.2
-PyJWT==2.12.1
+PyJWT==2.15.0
 pyparsing==3.2.5
 pytablewriter==1.2.1
 pythainlp==5.1.2
@@ -269,7 +269,7 @@ smart_open==7.4.1
 smmap==5.0.2
 sniffio==1.3.1
 soundfile==0.13.1
-soupsieve==2.8
+soupsieve==4.0
 soxr==1.0.0
 spacy==3.8.7
 spacy-legacy==3.0.12
@@ -299,7 +299,7 @@ torch_c_dlpack_ext==0.1.5
 torchaudio==2.10.0
 torchmetrics==0.10.3
 torchvision==0.25.0
-tornado==6.5.2
+tornado==6.6.1
 tqdm==4.67.1
 tqdm-multiprocess==0.0.11
 traitlets==5.14.3
@@ -317,7 +317,7 @@ universal_pathlib==0.3.7
 urllib3==2.5.0
 uvicorn==0.38.0
 uvloop==0.22.1
-vllm==0.19.1
+vllm==0.32.0
 wandb==0.23.0
 wasabi==1.1.3
 watchfiles==1.1.1
